@@ -22,6 +22,18 @@ An independent net art and editorial project. Explore 100 archival videos about 
 
 *Actual launch artwork integrated in the app. Generated illustrations, not documentary frames or verified screenshots.*
 
+## Why I created Silvio TV
+
+When I was young, Silvio Berlusconi was something of a public enemy to me. I was on the opposite side politically, and I never voted for him. Yet, during the final years of his life, I realised something I would never have expected: I missed him.
+
+I work in communications and have studied the subject for years. Beyond political differences, I recognise Berlusconi as someone who profoundly changed the way people communicate, make television and occupy the public stage in Italy. Today, I remember him fondly without abandoning my own beliefs.
+
+When I decided to experiment with web apps, I asked myself: why not create a little television that brings back a different moment of Silvio every time I turn it on?
+
+That is how Silvio TV came to be: a technological experiment, a small piece of net art and, above all, a personal and affectionate tribute. Not a political manifesto or an attempt to rewrite history. Simply my way of remembering him.
+
+— **Emanuele BDC**
+
 ## The experience
 
 | FULLSCREEN | RANDOM TV | TOUCH FIRST |

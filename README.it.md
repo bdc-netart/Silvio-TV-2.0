@@ -22,6 +22,18 @@ Un progetto indipendente di net art e ricerca editoriale. Esplora 100 filmati d'
 
 *Grafiche effettivamente integrate nell'app. Illustrazioni generate, non fotogrammi documentari o screenshot verificati.*
 
+## Perché ho creato Silvio TV
+
+Quando ero giovane, Silvio Berlusconi era per me una sorta di nemico pubblico. Ero politicamente dalla parte opposta e non l'ho mai votato. Eppure, negli ultimi anni della sua vita, mi sono accorto di una cosa che non avrei mai immaginato: mi mancava.
+
+Mi occupo di comunicazione e la studio da anni. Al di là delle idee politiche, riconosco in Berlusconi una persona che ha cambiato profondamente il modo di comunicare, di fare televisione e di stare sulla scena pubblica italiana. Oggi lo ricordo con simpatia, senza per questo rinnegare le mie idee.
+
+Quando ho deciso di sperimentare con le web app, mi sono chiesto: perché non creare una piccola televisione che mi restituisse, ogni volta che la accendo, un momento diverso di Silvio?
+
+È nata così Silvio TV: un esperimento tecnologico, un piccolo progetto di net art e, soprattutto, un tributo personale e affettuoso. Non un manifesto politico, né un tentativo di riscrivere la storia. Semplicemente, il mio modo di ricordarlo.
+
+— **Emanuele BDC**
+
 ## L'esperienza
 
 | FULLSCREEN | RANDOM TV | TOUCH FIRST |
