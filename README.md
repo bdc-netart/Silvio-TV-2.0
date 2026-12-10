@@ -15,22 +15,21 @@ Progetto editoriale non ufficiale di [EmaF205](https://linktr.ee/emaf205).
   <img src="docs/images/02-player.jpg" alt="Filmato di Villa Certosa a tutto schermo, con il pulsante volume in basso" width="220">
 </p>
 
-Screenshot del sito live a larghezza mobile. Il fotogramma del player è tratto da [Villa Certosa](https://commons.wikimedia.org/wiki/File:Berlusconi_and_Putin_in_Certosa.webm), Kremlin.ru, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); inquadratura ritagliata dal player.
+Screenshot della versione precedente del sito live a larghezza mobile. Il fotogramma del player è tratto da [Villa Certosa](https://commons.wikimedia.org/wiki/File:Berlusconi_and_Putin_in_Certosa.webm), Kremlin.ru, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); inquadratura ritagliata dal player.
 
 [Scarica la cover social (JPG, 1280 × 640)](docs/images/social-cover.jpg)
 
 ## Come si usa
 
-- All’apertura compare la copertina di Silvio TV 2.0. Passa automaticamente al primo filmato entro 7 secondi; scorri o toccala per saltarla.
-- Il primo filmato è scelto a caso. Ogni volta che apri un filmato, la riproduzione parte da un punto casuale di un intervallo selezionato.
-- Scorri a sinistra o a destra per andare avanti o indietro. Su desktop puoi anche usare le frecce della tastiera.
-- L’audio è spento all’avvio. Tocca **Volume** in basso a destra per attivarlo. Le fonti e le licenze sono nella [pagina di progetto](https://archivio-berlusconi.emagumroad.workers.dev/about/).
-- I filmati riempiono lo schermo: l’inquadratura può risultare ritagliata. Non passano automaticamente al successivo quando finiscono.
-- Nel browser usa «Installa Silvio TV». Se non appare la conferma nativa, l’invito indica come aggiungere l’app alla schermata Home. L’interfaccia può aprirsi offline dopo il primo caricamento, ma i filmati richiedono internet.
+- La copertina dura circa 1,2 secondi al primo accesso; premi Guarda ora per saltarla. Gli accessi successivi aprono il player.
+- Scorri o usa le frecce e i pulsanti per cambiare filmato. Tocca per mostrare i controlli, poi tocca ancora per pausa/ripresa.
+- Audio inizialmente disattivato. Inquadratura intera e modalità fullscreen dove supportata.
+- Informazioni e opzioni: titolo, data, fonti, licenze, installazione e riproduzione automatica del successivo, attiva per default e disattivabile.
+- Dopo tre errori consecutivi compaiono Riprova e Prossimo. Il gesto verso il basso ricarica il filmato corrente. I filmati richiedono internet.
 
 ## Sorgente ed esecuzione locale
 
-Il [Worker](worker.js) contiene l’app, il manifest PWA, il service worker e il catalogo. Con Node.js disponibile, dalla cartella del repository:
+Il [Worker](worker.js) serve l’app, il manifest PWA e il service worker. Player, stile e catalogo sono separati in [src/](src/). Con Node.js disponibile, dalla cartella del repository:
 
 ```sh
 npx wrangler dev --local
