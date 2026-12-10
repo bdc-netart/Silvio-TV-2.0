@@ -10,6 +10,8 @@
 
 <p align="center"><strong>English</strong> · <a href="README.it.md">Italiano</a></p>
 
+<p align="center"><a href="https://silvio-tv-3-preview.emagumroad.workers.dev/"><img src="v3/assets/qr-open-app.svg" alt="Scan the QR code to open Silvio TV" width="164" height="164"></a><br><strong>Scan to watch on your phone</strong></p>
+
 ---
 
 ## A television without a schedule

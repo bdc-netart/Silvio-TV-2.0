@@ -10,6 +10,8 @@
 
 <p align="center"><a href="README.md">English</a> · <strong>Italiano</strong></p>
 
+<p align="center"><a href="https://silvio-tv-3-preview.emagumroad.workers.dev/"><img src="v3/assets/qr-open-app.svg" alt="Scansiona il QR code per aprire Silvio TV" width="164" height="164"></a><br><strong>Scansiona e guarda sul telefono</strong></p>
+
 ---
 
 ## Una televisione senza palinsesto
