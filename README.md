@@ -28,6 +28,16 @@ Screenshot del sito live a larghezza mobile. Il fotogramma del player è tratto 
 - I filmati riempiono lo schermo: l’inquadratura può risultare ritagliata. Non passano automaticamente al successivo quando finiscono.
 - Nel browser usa «Installa Silvio TV». Se non appare la conferma nativa, l’invito indica come aggiungere l’app alla schermata Home. L’interfaccia può aprirsi offline dopo il primo caricamento, ma i filmati richiedono internet.
 
+## Sorgente ed esecuzione locale
+
+Il [Worker](worker.js) contiene l’app, il manifest PWA, il service worker e il catalogo. Con Node.js disponibile, dalla cartella del repository:
+
+```sh
+npx wrangler dev --local
+```
+
+Apri l’indirizzo indicato da Wrangler (di norma `http://localhost:8787`). I video restano negli archivi di provenienza e la riproduzione richiede internet. La configurazione è per sviluppo locale: non è collegata al rilascio del sito live.
+
 ## Filmati e diritti
 
 | Data | Fonte e filmato | Crediti e riutilizzo |
